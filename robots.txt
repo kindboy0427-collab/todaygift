@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kindboy0427-collab.github.io/todaygift/sitemap.xml

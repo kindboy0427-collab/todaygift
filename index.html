@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오늘의 선물 | 카카오톡 선물하기 인기 선물 한눈에 보기</title>
+<meta name="description" content="카카오톡 선물하기 상품 4만여 개를 위시·최근 구매·할인율로 정리했어요. 집들이, 크리스마스, 부모님, 직장동료 선물을 가격대별로 바로 찾아보세요.">
+<meta property="og:title" content="오늘의 선물 | 인기 선물 한눈에 보기">
+<meta property="og:description" content="위시·구매 많은 선물을 상황별·가격대별로 한눈에.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="./">오늘의 선물</a>
+  <span class="sub" id="sub">선물 고민 끝, 위시·구매 많은 순으로</span>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>지금 사람들이 고르는 선물</h1>
+    <p id="heroNote">상품 정보를 불러오는 중이에요…</p>
+  </section>
+
+  <section class="controls" aria-label="선물 찾기">
+    <div class="search">
+      <input id="q" type="search" placeholder="상품명·브랜드 검색 (예: 핸드크림, 감귤, 무드등)" autocomplete="off">
+    </div>
+    <div class="chips" id="tagChips" role="group" aria-label="상황"></div>
+    <div class="chips" id="bandChips" role="group" aria-label="가격대"></div>
+    <div class="row">
+      <select id="cat" aria-label="카테고리"><option value="">모든 카테고리</option></select>
+      <select id="sort" aria-label="정렬">
+        <option value="score">추천순</option>
+        <option value="buy">최근 구매 많은 순</option>
+        <option value="wish">위시 많은 순</option>
+        <option value="disc">할인율 높은 순</option>
+        <option value="low">낮은 가격순</option>
+        <option value="high">높은 가격순</option>
+      </select>
+      <label class="tog"><input type="checkbox" id="sale"> 할인 중만</label>
+    </div>
+    <div class="count" id="count"></div>
+  </section>
+
+  <div class="grid" id="grid"></div>
+  <div class="more"><button id="moreBtn" hidden>더 보기</button></div>
+
+  <section class="pages">
+    <h2>상황별·가격대별 추천 모음</h2>
+    <nav class="related" id="pageLinks"></nav>
+  </section>
+
+  <p class="note" id="note">상품 링크는 카카오톡 선물하기 큐레이터 링크로, 구매 시 운영자가 수수료를 받을 수 있어요.</p>
+</main>
+<footer class="foot" id="foot">오늘의 선물 · 카카오톡 선물하기 상품 정보 기반</footer>
+<script src="app.js"></script>
+</body>
+</html>
